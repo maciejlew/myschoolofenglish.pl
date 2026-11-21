@@ -75,7 +75,7 @@ W obliczu egzaminu zachęcamy do wytężonej pracy, sprawdzamy zaangażowanie ku
 
 [Sprawdź wolne miejsca](/kontakt.html){: .ms-button}
 
-[☎ 505 099 321](tel:+48505099321)
+[505 099 321](tel:+48505099321)
 {: .ms-offer-phone}
 
 </div>
@@ -98,7 +98,7 @@ Przyjemna i wesoła atmosfera, towarzysząca naszym spotkaniom, sprawia, że kur
 
 [Sprawdź wolne miejsca](/kontakt.html){: .ms-button}
 
-[☎ 505 099 321](tel:+48505099321)
+[505 099 321](tel:+48505099321)
 {: .ms-offer-phone}
 
 </div>
@@ -121,7 +121,7 @@ W trakcie trwania kursu przeprowadzamy testy sprawdzające Państwa postępy w n
 
 [Sprawdź wolne miejsca](/kontakt.html){: .ms-button}
 
-[☎ 505 099 321](tel:+48505099321)
+[505 099 321](tel:+48505099321)
 {: .ms-offer-phone}
 
 </div>

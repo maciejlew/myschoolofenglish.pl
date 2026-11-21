@@ -161,6 +161,14 @@ $ms-text-h1-min: 1.75rem;
 }
 
 
+/* Decorative generated content */
+
+@mixin ms-decorative($value) {
+  content: $value;
+  content: $value #{"/"} "";
+}
+
+
 /* Headers */
 
 @mixin ms-h1 {
@@ -676,18 +684,34 @@ html body {
 }
 
 .ms-hero__features {
+  margin-left: 0;
+  padding-left: 0;
+  list-style: none;
   color: $ms-color-text-muted;
   line-height: 1.8;
 }
 
-.ms-hero__features span {
+.ms-hero__features li {
+  display: inline;
+}
+
+.ms-hero__features li + li::before {
+  @include ms-decorative("\2022");
+  margin: 0 calc(.3rem + .25em) 0 .3rem;
   color: $ms-color-accent;
-  margin: 0 .3rem;
+}
+
+.ms-hero__sep::before {
+  @include ms-decorative("\00B7");
 }
 
 .ms-hero__enrollment {
   margin-top: $ms-space-lg;
   font-weight: 700;
+}
+
+.ms-hero__phone a::before {
+  @include ms-decorative("\260E\00A0");
 }
 
 
@@ -785,16 +809,22 @@ h2 > .ms-kicker {
 
 .ms-features {
   @include ms-grid(repeat(2, 1fr), $ms-space-lg);
+  counter-reset: ms-feature;
 }
 
 .ms-feature {
   @include ms-card;
+  counter-increment: ms-feature;
 }
 
 .ms-feature__number {
   color: $ms-color-accent;
   font-size: $ms-text-xs;
   font-weight: 700;
+}
+
+.ms-feature__number::before {
+  @include ms-decorative(counter(ms-feature, decimal-leading-zero));
 }
 
 .ms-feature h3 {
@@ -1156,6 +1186,10 @@ h2 > .ms-kicker {
 
 .ms-offer-phone a:hover {
   color: $ms-color-accent;
+}
+
+.ms-offer-phone a::before {
+  @include ms-decorative("\260E\00A0");
 }
 
 .ms-offer-card:last-child {
@@ -1770,6 +1804,10 @@ h2 > .ms-kicker {
 .ms-blog__post-more {
   color: $ms-color-primary;
   font-weight: 700;
+}
+
+.ms-blog__post-more::after {
+  @include ms-decorative("\00A0\2192");
 }
 
 @media (max-width: $ms-breakpoint-mobile) {
