@@ -47,5 +47,42 @@ layout: default
 
   </div>
 
+  {%- assign ms_index = nil -%}
+  {%- for ms_post in site.posts -%}
+    {%- if ms_post.url == page.url -%}
+      {%- assign ms_index = forloop.index0 -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- assign ms_newer = nil -%}
+  {%- assign ms_older = nil -%}
+  {%- if ms_index != nil -%}
+    {%- if ms_index > 0 -%}
+      {%- assign ms_newer_index = ms_index | minus: 1 -%}
+      {%- assign ms_newer = site.posts[ms_newer_index] -%}
+    {%- endif -%}
+    {%- assign ms_older_index = ms_index | plus: 1 -%}
+    {%- assign ms_older = site.posts[ms_older_index] -%}
+  {%- endif -%}
+
+  <nav class="ms-post__nav" aria-label="Nawigacja po wpisach bloga">
+    <ul>
+      {%- if ms_older %}
+      <li class="ms-post__nav-item ms-post__nav-item--older">
+        <span class="ms-post__nav-label">Starszy wpis</span>
+        <a href="{{ ms_older.url | relative_url }}" rel="prev">{% include wcag-language-of-parts.html text=ms_older.title whole=ms_older.title_lang parts=ms_older.title_en_parts %}</a>
+      </li>
+      {%- endif %}
+      {%- if ms_newer %}
+      <li class="ms-post__nav-item ms-post__nav-item--newer">
+        <span class="ms-post__nav-label">Nowszy wpis</span>
+        <a href="{{ ms_newer.url | relative_url }}" rel="next">{% include wcag-language-of-parts.html text=ms_newer.title whole=ms_newer.title_lang parts=ms_newer.title_en_parts %}</a>
+      </li>
+      {%- endif %}
+      <li class="ms-post__nav-all">
+        <a href="{{ '/blog/' | relative_url }}">Wszystkie wpisy na blogu</a>
+      </li>
+    </ul>
+  </nav>
+
 </article>
 

@@ -19,56 +19,158 @@ layout: default
       {% endif %}
     </header>
 
+    {%- assign ms_years = site.posts | group_by_exp: "post", "post.date | date: '%Y'" -%}
+
+    <div class="ms-blog__tools">
+
+      <nav class="ms-blog__years" aria-labelledby="ms-blog-years-title">
+        <p class="ms-blog__tools-title" id="ms-blog-years-title">Archiwum według roku</p>
+        <ul>
+          {%- for year in ms_years %}
+          <li data-year="{{ year.name }}"><a href="#rok-{{ year.name }}">{{ year.name }}</a></li>
+          {%- endfor %}
+        </ul>
+      </nav>
+
+      <form class="ms-blog__search" id="ms-blog-search" role="search" aria-label="Wyszukiwarka wpisów" hidden>
+        <label class="ms-blog__tools-title" for="ms-blog-search-input">Szukaj we wpisach</label>
+        <input type="search" id="ms-blog-search-input" name="q" autocomplete="off" aria-describedby="ms-blog-search-status">
+        <p class="ms-blog__search-status" id="ms-blog-search-status" role="status"></p>
+      </form>
+
+    </div>
+
     <div class="ms-blog__posts">
 
-      {% for post in site.posts %}
+      {%- for year in ms_years %}
 
-        <article class="ms-blog__post">
+      <section class="ms-blog__year" aria-labelledby="rok-{{ year.name }}">
 
-          <div class="ms-blog__post-date">
-            <time datetime="{{ post.date | date_to_xmlschema }}">
-              {{ post.date | date: site.minima.date_format }}
-            </time>
-          </div>
+        <h2 class="ms-blog__year-title" id="rok-{{ year.name }}">{{ year.name }}</h2>
 
-          <h2>
-            <a href="{{ post.url | relative_url }}">
-              {% include wcag-language-of-parts.html text=post.title whole=post.title_lang parts=post.title_en_parts %}
-            </a>
-          </h2>
+        {% for post in year.items %}
 
-          {% if post.description %}
-            <div class="ms-blog__post-excerpt">
-              {% include wcag-language-of-parts.html text=post.description parts=post.description_en_parts %}
+
+          <article class="ms-blog__post">
+
+            <div class="ms-blog__post-date">
+              <time datetime="{{ post.date | date_to_xmlschema }}">
+                {{ post.date | date: site.minima.date_format }}
+              </time>
             </div>
-          {% elsif post.excerpt %}
-            <div class="ms-blog__post-excerpt">
-              {{ post.excerpt | strip_html | truncatewords: 35 }}
-            </div>
-          {% endif %}
 
-          <div class="ms-blog__post-meta">
+            <h3>
+              <a href="{{ post.url | relative_url }}">
+                {% include wcag-language-of-parts.html text=post.title whole=post.title_lang parts=post.title_en_parts %}
+              </a>
+            </h3>
 
-            {% if post.categories and post.categories != empty %}
-              <span class="ms-blog__post-category">
-                {{ post.categories | first }}
-              </span>
+            {% if post.description %}
+              <div class="ms-blog__post-excerpt">
+                {% include wcag-language-of-parts.html text=post.description parts=post.description_en_parts %}
+              </div>
+            {% elsif post.excerpt %}
+              <div class="ms-blog__post-excerpt">
+                {{ post.excerpt | strip_html | truncatewords: 35 }}
+              </div>
             {% endif %}
 
-            {% if post.author %}
-              <span>{{ post.author }}</span>
-            {% endif %}
+            <div class="ms-blog__post-meta">
 
-            <span class="ms-blog__post-more" aria-hidden="true">Czytaj artykuł</span>
+              {% if post.categories and post.categories != empty %}
+                <span class="ms-blog__post-category">
+                  {{ post.categories | first }}
+                </span>
+              {% endif %}
 
-          </div>
+              {% if post.author %}
+                <span>{{ post.author }}</span>
+              {% endif %}
 
-        </article>
+              <span class="ms-blog__post-more" aria-hidden="true">Czytaj artykuł</span>
 
-      {% endfor %}
+            </div>
+
+          </article>
+
+        {% endfor %}
+
+      </section>
+
+      {%- endfor %}
 
     </div>
 
   </div>
 </div>
 
+<script>
+  (function () {
+    var form = document.getElementById('ms-blog-search');
+    var input = document.getElementById('ms-blog-search-input');
+    var status = document.getElementById('ms-blog-search-status');
+    if (!form || !input || !status) return;
+
+    function normalize(text) {
+      return text
+        .toLowerCase()
+        .replace(/\u0142/g, 'l')
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .replace(/\s+/g, ' ');
+    }
+
+    var items = [].slice.call(document.querySelectorAll('.ms-blog__post')).map(function (el) {
+      var title = el.querySelector('h3');
+      var excerpt = el.querySelector('.ms-blog__post-excerpt');
+      return {
+        el: el,
+        text: normalize((title ? title.textContent : '') + ' ' + (excerpt ? excerpt.textContent : ''))
+      };
+    });
+    var years = [].slice.call(document.querySelectorAll('.ms-blog__year'));
+    var yearLinks = [].slice.call(document.querySelectorAll('.ms-blog__years li'));
+    var timer;
+
+    function filter() {
+      var words = normalize(input.value).split(' ').filter(Boolean);
+      var shown = 0;
+
+      items.forEach(function (item) {
+        var match = words.every(function (word) { return item.text.indexOf(word) !== -1; });
+        item.el.hidden = !match;
+        if (match) shown++;
+      });
+
+      years.forEach(function (section) {
+        section.hidden = !section.querySelector('.ms-blog__post:not([hidden])');
+      });
+
+      yearLinks.forEach(function (li) {
+        var section = document.getElementById('rok-' + li.getAttribute('data-year'));
+        li.hidden = !!section && section.parentNode.hidden;
+      });
+
+      if (!words.length) {
+        status.textContent = '';
+      } else if (!shown) {
+        status.textContent = 'Brak wpisów pasujących do wyszukiwania.';
+      } else {
+        status.textContent = 'Wyświetlone wpisy: ' + shown + ' z ' + items.length + '.';
+      }
+    }
+
+    input.addEventListener('input', function () {
+      clearTimeout(timer);
+      timer = setTimeout(filter, 300);
+    });
+
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+      clearTimeout(timer);
+      filter();
+    });
+
+    form.hidden = false;
+  })();
+</script>

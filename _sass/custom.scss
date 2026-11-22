@@ -1748,33 +1748,33 @@ h2 > .ms-kicker {
   letter-spacing: .05em;
 }
 
-.ms-blog__post h2 {
+.ms-blog__post h3 {
   margin: 0 0 .75rem;
   font-size: clamp($ms-text-xl, 3vw, $ms-text-2xl);
   line-height: 1.2;
 }
 
-.ms-blog__post h2 a {
+.ms-blog__post h3 a {
   color: inherit;
   text-decoration: none;
 }
 
-.ms-blog__post h2 a:hover {
+.ms-blog__post h3 a:hover {
   color: $ms-color-accent;
 }
 
-.ms-blog__post h2 a::after {
+.ms-blog__post h3 a::after {
   content: "";
   position: absolute;
   inset: 0;
   border-radius: $ms-radius-md;
 }
 
-.ms-blog__post h2 a:focus-visible {
+.ms-blog__post h3 a:focus-visible {
   outline: none;
 }
 
-.ms-blog__post h2 a:focus-visible::after {
+.ms-blog__post h3 a:focus-visible::after {
   outline: 3px solid $ms-color-accent;
   outline-offset: 2px;
 }
@@ -1808,6 +1808,86 @@ h2 > .ms-kicker {
 
 .ms-blog__post-more::after {
   @include ms-decorative("\00A0\2192");
+}
+
+/* Blog: archive navigation */
+
+.ms-blog__tools {
+  margin-bottom: $ms-space-xl;
+}
+
+.ms-blog__tools-title {
+  display: block;
+  margin: 0 0 $ms-space-xs;
+  color: $ms-color-primary;
+  font-size: $ms-text-sm;
+  font-weight: 700;
+}
+
+.ms-blog__years {
+  margin-bottom: $ms-space-md;
+}
+
+.ms-blog__years ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $ms-space-xs;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ms-blog__years a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 $ms-space-md;
+  border: 2px solid $ms-color-primary;
+  border-radius: $ms-radius-pill;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.ms-blog__years a:hover {
+  border-color: $ms-color-accent;
+}
+
+.ms-blog__search input {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 30rem;
+  min-height: 44px;
+  padding: .5rem $ms-space-sm;
+  border: 1px solid $ms-color-text-subtle;
+  border-radius: $ms-radius-sm;
+  background: $ms-color-surface;
+  color: $ms-color-text;
+  font: inherit;
+}
+
+.ms-blog__search input:focus-visible {
+  outline: 3px solid $ms-color-accent;
+  outline-offset: 2px;
+}
+
+.ms-blog__search-status {
+  margin: 0;
+  color: $ms-color-text-muted;
+  font-size: $ms-text-sm;
+}
+
+.ms-blog__search-status:not(:empty) {
+  margin-top: $ms-space-xs;
+}
+
+.ms-blog__year + .ms-blog__year {
+  margin-top: $ms-space-xl;
+}
+
+.ms-blog__year-title {
+  margin: 0 0 $ms-space-md;
+  font-size: $ms-text-xl;
+  line-height: 1.2;
 }
 
 @media (max-width: $ms-breakpoint-mobile) {
@@ -1919,6 +1999,94 @@ h2 > .ms-kicker {
 .ms-post__content ol {
   margin-bottom: $ms-space-md;
   line-height: 1.8;
+}
+
+/* Blog: navigation between posts */
+
+.ms-post__nav {
+  max-width: $ms-text-width;
+  margin: $ms-space-2xl auto 0;
+  padding-top: $ms-space-lg;
+  border-top: $ms-card-border;
+}
+
+.ms-post__nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $ms-space-md;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ms-post__nav-item {
+  flex: 1 1 14rem;
+  margin: 0;
+}
+
+.ms-post__nav-all {
+  flex: 1 1 100%;
+  margin: 0;
+}
+
+.ms-post__nav-label {
+  display: block;
+  color: $ms-color-text-subtle;
+  font-size: $ms-text-xs;
+  font-weight: 700;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+}
+
+.ms-post__nav-item--older .ms-post__nav-label::before {
+  @include ms-decorative("\2190\00A0");
+}
+
+.ms-post__nav-item--newer .ms-post__nav-label::after {
+  @include ms-decorative("\00A0\2192");
+}
+
+
+/* Site map */
+
+.ms-sitemap h2 {
+  margin: 0 0 $ms-space-sm;
+  font-size: $ms-text-lg;
+  line-height: 1.3;
+}
+
+.ms-sitemap h3 {
+  margin: 0 0 $ms-space-xs;
+  font-size: $ms-text-base;
+  line-height: 1.3;
+}
+
+.ms-sitemap ul {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.ms-sitemap li {
+  margin-bottom: .4rem;
+}
+
+.ms-sitemap__groups,
+.ms-sitemap__years {
+  @include ms-grid(repeat(auto-fit, minmax(14rem, 1fr)), $ms-space-lg);
+  align-items: start;
+}
+
+.ms-sitemap__group {
+  @include ms-card;
+}
+
+.ms-sitemap__archive {
+  @include ms-card;
+  margin-top: $ms-space-xl;
+}
+
+.ms-sitemap__archive > p {
+  margin: 0 0 $ms-space-md;
 }
 
 @media (max-width: $ms-breakpoint-mobile) {
