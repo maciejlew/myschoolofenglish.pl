@@ -98,7 +98,7 @@ $ms-breakpoint-small: 480px;
 
 /* Typography */
 
-$ms-text-xs: .8rem;
+$ms-text-xs: .875rem;
 $ms-text-sm: .9rem;
 $ms-text-base: 1rem;
 $ms-text-lg: 1.2rem;
@@ -942,7 +942,7 @@ h2 > .ms-kicker {
   max-width: $ms-text-width;
   margin: $ms-space-md 0 0;
   color: $ms-color-text-subtle;
-  font-size: $ms-text-xs;
+  font-size: $ms-text-base;
   line-height: 1.5;
 }
 
@@ -1004,7 +1004,7 @@ h2 > .ms-kicker {
 .ms-safeguarding {
   padding: $ms-space-lg 0;
   background: $ms-color-surface-alt;
-  font-size: $ms-text-xs;
+  font-size: $ms-text-base;
   color: $ms-color-text-muted;
 }
 
