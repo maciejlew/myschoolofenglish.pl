@@ -120,12 +120,7 @@ $ms-text-h1-min: 1.75rem;
 
 /* Card interaction */
 
-.ms-feature,
-.ms-testimonial,
-.ms-workshop,
 .ms-docs li,
-.ms-offer-card,
-.ms-audience__item,
 .ms-blog__post {
   transition: transform .15s ease, box-shadow .15s ease;
 
@@ -802,6 +797,18 @@ h2 > .ms-kicker {
   color: $ms-color-primary !important;
 }
 
+@media (prefers-reduced-motion: reduce) {
+
+  .ms-button {
+    transition: none;
+  }
+
+  .ms-button:hover {
+    transform: none;
+  }
+
+}
+
 
 /* ========================================
    Dlaczego my
@@ -862,12 +869,45 @@ h2 > .ms-kicker {
   display: flex;
   flex-wrap: wrap;
   gap: .7rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
-.ms-tags span {
+.ms-tags li {
+  margin: 0;
   padding: .7rem 1rem;
-  border: 1px solid rgba(255,255,255,.3);
   border-radius: $ms-radius-pill;
+  background: rgba(255,255,255,.12);
+}
+
+.ms-tags a,
+.ms-tags a:visited {
+  display: block;
+  margin: -.7rem -1rem;
+  padding: .7rem 1rem;
+  border-radius: $ms-radius-pill;
+  color: $ms-color-text-inverse;
+  text-decoration: underline;
+  transition: background-color .15s ease, color .15s ease;
+}
+
+.ms-tags a:hover {
+  background: $ms-color-surface;
+  color: $ms-color-primary;
+}
+
+.ms-tags a:focus-visible {
+  outline: 3px solid $ms-color-text-inverse;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .ms-tags a {
+    transition: none;
+  }
+
 }
 
 
@@ -1239,6 +1279,7 @@ h2 > .ms-kicker {
 
 .ms-docs li {
   @include ms-card;
+  position: relative;
   margin: 0;
   padding: $ms-space-md;
 }
@@ -1251,6 +1292,32 @@ h2 > .ms-kicker {
 
 .ms-docs a:hover {
   color: $ms-color-accent;
+}
+
+.ms-docs a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: $ms-radius-md;
+}
+
+.ms-docs a:focus-visible {
+  outline: none;
+}
+
+.ms-docs a:focus-visible::after {
+  outline: 3px solid $ms-color-accent;
+  outline-offset: 2px;
+}
+
+.ms-docs__meta {
+  color: $ms-color-text-muted;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.ms-docs a:hover .ms-docs__meta {
+  color: inherit;
 }
 
 

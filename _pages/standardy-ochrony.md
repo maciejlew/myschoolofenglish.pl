@@ -27,9 +27,9 @@ breadcrumbs:
 
 <div class="ms-docs" markdown="1">
 
-- [Standardy ochrony małoletnich <span lang="en">My School of English</span>](/files/standardy-ochrony/standardy-ochrony-maloletnich-my-school-of-english.pdf)
-- [Standardy ochrony małoletnich <span lang="en">My School of English</span> – wersja skrócona](/files/standardy-ochrony/standardy-ochrony-maloletnich-my-school-of-english-wersja-skrocona.pdf)
-- [Załączniki do standardów](/files/standardy-ochrony/zalaczniki-do-standardow-ochrony-maloletnich-my-school-of-english.pdf)
+- [Standardy ochrony małoletnich <span lang="en">My School of English</span> <span class="ms-docs__meta">(PDF, 202 KB)</span>](/files/standardy-ochrony/standardy-ochrony-maloletnich-my-school-of-english.pdf)
+- [Standardy ochrony małoletnich <span lang="en">My School of English</span> – wersja skrócona <span class="ms-docs__meta">(PDF, 76 KB)</span>](/files/standardy-ochrony/standardy-ochrony-maloletnich-my-school-of-english-wersja-skrocona.pdf)
+- [Załączniki do standardów <span class="ms-docs__meta">(PDF, 366 KB)</span>](/files/standardy-ochrony/zalaczniki-do-standardow-ochrony-maloletnich-my-school-of-english.pdf)
 
 </div>
 
