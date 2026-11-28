@@ -36,7 +36,7 @@ redirect_from:
 
 - zajęcia indywidualne i grupowe (maksymalnie 6 osób)
 - zajęcia dla dzieci i dorosłych (od podstawówki do seniorów)
-- przygotowanie do egzaminu ósmoklasisty, matury, FCE, CAE
+- przygotowanie do egzaminu ósmoklasisty, matury, <span lang="en">First Certificate in English (FCE)</span>, <span lang="en">Certificate in Advanced English (CAE)</span>
 - Business English
 - Direct English
 - zajęcia plenerowe
