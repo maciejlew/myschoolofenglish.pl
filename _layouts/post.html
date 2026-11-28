@@ -18,7 +18,7 @@ layout: default
         class="dt-published"
         datetime="{{ page.date | date_to_xmlschema }}"
         itemprop="datePublished">
-        {{ page.date | date: site.minima.date_format }}
+        {% include polish-date.html date=page.date %}
       </time>
 
       {% if page.author %}

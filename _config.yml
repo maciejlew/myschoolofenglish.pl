@@ -39,8 +39,6 @@ collections:
     output: true
 
 permalink: /blog/:year/:month/:day/:title.html
-minima:
-  date_format: "%Y-%m-%d"
 
 header_pages:
   - _pages/oferta.md

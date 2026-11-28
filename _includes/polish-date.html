@@ -1,0 +1,3 @@
+{%- assign pd_months = "stycznia,lutego,marca,kwietnia,maja,czerwca,lipca,sierpnia,września,października,listopada,grudnia" | split: "," -%}
+{%- assign pd_index = include.date | date: "%-m" | minus: 1 -%}
+{{- include.date | date: "%-d" }} {{ pd_months[pd_index] }} {{ include.date | date: "%Y" -}}

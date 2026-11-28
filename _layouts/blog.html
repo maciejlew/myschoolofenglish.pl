@@ -55,7 +55,7 @@ layout: default
 
             <div class="ms-blog__post-date">
               <time datetime="{{ post.date | date_to_xmlschema }}">
-                {{ post.date | date: site.minima.date_format }}
+                {% include polish-date.html date=post.date %}
               </time>
             </div>
 
