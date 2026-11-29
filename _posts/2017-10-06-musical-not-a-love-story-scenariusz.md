@@ -6,7 +6,7 @@ date: 2017-10-06 22:03:25
 author: Małgorzata Bachanek
 is_post: true
 description: 'Scenariusz musicalu "NOT A LOVE STORY", zainspirowanego prawdziwą kłótnią i przygotowanego jako wspólny projekt. Musical miał swoją premierę w czerwcu 2016 roku, a jego oprawę muzyczną stanowiły utwory The Beatles.'
-description_en_parts: ["NOT A LOVE STORY"]
+description_en_parts: ["NOT A LOVE STORY", "The Beatles"]
 breadcrumbs:
   - title: "Strona główna"
     url: "/"
@@ -24,5 +24,5 @@ Tak oto powstał musical <span lang="en">"NOT A LOVE STORY"</span>, którego [pr
 
 Poniżej scenariusz mojego autorstwa, może się komuś przyda :)
 
-Muzyka — The Beatles.
+Muzyka — <span lang="en">The Beatles</span>.
 

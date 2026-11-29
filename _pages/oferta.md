@@ -37,8 +37,8 @@ redirect_from:
 - zajęcia indywidualne i grupowe (maksymalnie 6 osób)
 - zajęcia dla dzieci i dorosłych (od podstawówki do seniorów)
 - przygotowanie do egzaminu ósmoklasisty, matury, <span lang="en">First Certificate in English (FCE)</span>, <span lang="en">Certificate in Advanced English (CAE)</span>
-- Business English
-- Direct English
+- <span lang="en">Business English</span>
+- <span lang="en">Direct English</span>
 - zajęcia plenerowe
 - warsztaty językowe na miejscu i w Anglii
 - kursy językowe w Anglii
@@ -88,9 +88,9 @@ W obliczu egzaminu zachęcamy do wytężonej pracy, sprawdzamy zaangażowanie ku
 
 To zajęcia dla dorosłych mające na celu przełamanie bariery w swobodnym posługiwaniu się językiem angielskim.
 
-Na zajęciach w dużej mierze opieramy się na metodzie Direct English, polegającej na zadawaniu pytań i uzyskiwaniu odpowiedzi, a co za tym idzie – na budowaniu konwersacji w oparciu o stopniowo poznawane słówka i zagadnienia gramatyczne.
+Na zajęciach w dużej mierze opieramy się na metodzie <span lang="en">Direct English</span>, polegającej na zadawaniu pytań i uzyskiwaniu odpowiedzi, a co za tym idzie – na budowaniu konwersacji w oparciu o stopniowo poznawane słówka i zagadnienia gramatyczne.
 
-Wydawnictwo Direct English, z którym <span lang="en">My School of English</span> ma przyjemność współpracować, zaopatruje słuchaczy w podręczniki i płyty CD, jak również umożliwia dostęp do platformy e-learningowej.
+Wydawnictwo <span lang="en">Direct English</span>, z którym <span lang="en">My School of English</span> ma przyjemność współpracować, zaopatruje słuchaczy w podręczniki i płyty CD, jak również umożliwia dostęp do platformy e-learningowej.
 
 Na zajęciach nie ograniczamy się jedynie do zadawania pytań w oparciu o podręcznik. Stosujemy także inne materiały (źródłowe i autorskie), gry, prezentacje oraz prelekcje, ponieważ uważamy, że zróżnicowanie planu zajęć zwiększa ich efektywność.
 

@@ -65,7 +65,7 @@ breadcrumbs:
 
     <p>Płatności w formie uśrednionych rat miesięcznych lub semestralnych.</p>
 
-    <p>Zajęcia Business English wyceniane są indywidualnie.</p>
+    <p>Zajęcia <span lang="en">Business English</span> wyceniane są indywidualnie.</p>
 
   </div>
 </section>
@@ -85,7 +85,7 @@ breadcrumbs:
 
       <p>Tygodniowy obóz języka angielskiego w malowniczym Chester.</p>
 
-      <p>Oferta obejmuje kurs języka angielskiego w partnerskiej szkole English in Chester, warsztaty tematyczne, wycieczki krajoznawcze, zakwaterowanie u rodzin brytyjskich, pełne wyżywienie, ubezpieczenie i opiekę rezydenta <span lang="en">My School of English</span>.</p>
+      <p>Oferta obejmuje kurs języka angielskiego w partnerskiej szkole <span lang="en">English in Chester</span>, warsztaty tematyczne, wycieczki krajoznawcze, zakwaterowanie u rodzin brytyjskich, pełne wyżywienie, ubezpieczenie i opiekę rezydenta <span lang="en">My School of English</span>.</p>
 
       <p>Gorąco polecamy!</p>
     </div>
