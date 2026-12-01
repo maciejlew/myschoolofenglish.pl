@@ -3,7 +3,7 @@ layout: post
 title: "Obóz językowy w Chester"
 date: 2016-07-02 17:29:29 +0200
 author: Małgorzata Bachanek
-description: "Relacja z pierwszego obozu językowego My School of English w Chester – nauka angielskiego z native speakerami, pobyt u brytyjskich rodzin, warsztaty historyczne, wycieczki i poznawanie brytyjskiej kultury."
+description: "Relacja z pierwszego obozu językowego My School of English w Chester – nauka angielskiego z native speaker'ami, pobyt u brytyjskich rodzin, warsztaty historyczne, wycieczki i poznawanie brytyjskiej kultury."
 description_en_parts: ["My School of English", "native speaker"]
 is_post: true
 breadcrumbs:

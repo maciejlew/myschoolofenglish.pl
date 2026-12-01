@@ -10,7 +10,7 @@ layout: default
       <h1>{{ page.title | default: "Blog" }}</h1>
 
       {% if page.description %}
-        <p>{{ page.description }}</p>
+        <p>{% include wcag-language-of-parts.html text=page.description parts=page.description_en_parts %}</p>
       {% else %}
         <p>
           Praktyczne artykuły, wskazówki i inspiracje

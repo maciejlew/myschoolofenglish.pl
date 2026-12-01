@@ -27,7 +27,7 @@ breadcrumbs:
             /assets/img/kadra/malgorzata-bachanek-960.jpg 960w"
     sizes="(max-width: 700px) min(100vw, 360px), 420px"
     width="960" height="1440"
-    alt="Małgorzata Bachanek, założycielka My School of English"
+    alt="Małgorzata Bachanek, założycielka szkoły"
     fetchpriority="high"
     decoding="async">
 </div>
