@@ -251,6 +251,17 @@ a {
 }
 
 
+:focus-visible {
+  outline: 3px solid $ms-color-accent;
+  outline-offset: 2px;
+}
+
+.ms-section--primary :focus-visible,
+.ms-section--price :focus-visible {
+  outline-color: $ms-color-text-inverse;
+}
+
+
 /* ========================================
    Spacing
    ======================================== */
