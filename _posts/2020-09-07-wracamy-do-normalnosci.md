@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Wracamy do normalności :) miejmy nadzieję, że na stałe."
+title: "Wracamy do normalności, miejmy nadzieję, że na stałe."
 description: "My School of English w Bytomiu rozpoczyna nowy rok szkolny stacjonarnie, zachowując zalecenia sanitarne i pozostając gotową do przejścia na zajęcia online w razie zmiany sytuacji."
 description_en_parts: ["My School of English", "online"]
 author: Małgorzata Bachanek

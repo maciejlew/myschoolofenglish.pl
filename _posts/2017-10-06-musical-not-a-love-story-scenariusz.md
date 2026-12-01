@@ -18,11 +18,11 @@ redirect_from:
   - /2017/10/06/musical-not-a-love-story-scenariusz.html
 ---
 
-Zainspirowana pewną kłótnią w damskiej toalecie (nie będąc równocześnie jej uczestniczką), wpadłam na pomysł zaangażowania zwaśnionych dam we wspólny projekt :)
+Zainspirowana pewną kłótnią w damskiej toalecie (nie będąc równocześnie jej uczestniczką), wpadłam na pomysł zaangażowania zwaśnionych dam we wspólny projekt <span aria-hidden="true">:)</span>
 
 Tak oto powstał musical <span lang="en">"Not a love story"</span>, którego [premierę mieliśmy w czerwcu 2016 roku](/blog/2016/06/20/uroczyste-zakonczenie-roku-szkolnego-201516.html).
 
-Poniżej scenariusz mojego autorstwa, może się komuś przyda :)
+Poniżej scenariusz mojego autorstwa, może się komuś przyda <span aria-hidden="true">:)</span>
 
 Muzyka — <span lang="en">The Beatles</span>.
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Blaski i cienie zawodu lektorki języka angielskiego :)"
+title: "Blaski i cienie zawodu lektorki języka angielskiego"
 description: "Opowieść o pracy lektorki języka angielskiego, spotkaniu z uczniami w Miejskiej Bibliotece Publicznej w Bytomiu oraz o tym, jak wygląda codzienność nauczyciela."
 date: 2018-05-11 11:20:16
 author: Małgorzata Bachanek
