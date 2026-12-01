@@ -19,11 +19,11 @@ Po raz pierwszy w swej działalności, <span lang="en">My school of English</spa
 
 Chester to urokliwe miasto w zachodniej Anglii, przesiąknięte tradycją, historią i wysoką kulturą. Celem naszej wizyty było doświadczenie powyższych, a bogaty program obozu bardzo nam w tym pomógł.
 
-## TRADYCJA
+## Tradycja
 
 Chester jest kwintesencją brytyjskiej tradycji; zupełnym przeciwieństwem kosmopolitycznego i rozrywkowego Londynu. Tutaj życie zastygło w przeszłości, tutaj popija się herbatkę w popularnych herbaciarniach (<span lang="en">tea rooms</span>), tutaj gromadnie uczestniczy się w wyścigach konnych (panie w obowiązkowych kapeluszach), a w niedzielę kosi trawnik. Każdego dnia poznawaliśmy kolejne obyczaje.
 
-## HISTORIA
+## Historia
 
 Niesamowite jest, jak w tak niewielkim mieście udało się zachować zabytki z tak wielu okresów jego naprawdę bogatej historii. Są więc tutaj okazałe pozostałości Cesarstwa Rzymskiego, w tym doskonale zachowany amfiteatr i ogrody rzymskie, są przepiękne budowle z czasów panowania Tudorów, tak wówczas, jak i teraz pełniące funkcje sklepów, są też bardzo liczne przykłady wystawnych domów gregoriańskich i wiktoriańskich.
 
@@ -31,7 +31,7 @@ Próbując zgłębić historię Chester dwukrotnie odwiedziliśmy <span lang="en
 
 W ramach doświadczania historii na własnej skórze, uczestniczyliśmy w treningu rzymskich legionów. Byliśmy także na wycieczce w północnej Walii, podczas której odwiedziliśmy średniowieczny zamek Conwy.
 
-## WYSOKA KULTURA
+## Wysoka kultura
 
 Przykładów obecności kultury w życiu mieszkańców Chester jest wiele, my mieliśmy cudowną okazję obejrzenia premiery sztuki Szekspira zatytułowanej “Jak wam się podoba” (oczywiście w oryginale). W sezonie letnim <span lang="en">Grosvenor Park Open Air Theatre</span> wystawia Szekspira w sposób, jaki z pewnością spodobałby się samemu autorowi. Amfiteatr znajduje się w parku, widownia zgromadzona jest wokół sceny, a całe wydarzenie przypomina trochę piknik, gdyż jedzenie i picie nie jest zabronione podczas przedstawienia. Wysoka kultura bez zadęcia.
 

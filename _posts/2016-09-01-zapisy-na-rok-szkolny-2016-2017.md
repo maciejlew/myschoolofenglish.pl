@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "ZAPISY NA ROK SZKOLNY 2016/2017"
+title: "Zapisy na rok szkolny 2016/2017"
 date: 2016-09-01 12:49:00 +0200
 description: "Zapraszamy dzieci i dorosłych do kreatywnej szkoły talentów i języka angielskiego. W roku szkolnym 2016/2017 przygotowaliśmy zajęcia językowe oraz bogaty program warsztatów i wydarzeń."
 breadcrumbs:
@@ -26,7 +26,7 @@ Oprócz zajęć standardowych przygotowaliśmy szeroką ofertę warsztatów jęz
 - [warsztaty ogrodnicze <span lang="en">"English garden"</span>](/blog/2017/04/15/warsztaty-literacko-ogrodnicze-english-garden.html)
 - [warsztaty literackie <span lang="en">"Let's read!"</span>](/blog/2016/07/27/wakacyjne-warsztaty-literackie.html)
 
-I WIELE INNYCH ATRAKCJI!
+I wiele innych atrakcji!
 
-ZAPRASZAMY!
+Zapraszamy!
 

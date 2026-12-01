@@ -696,6 +696,10 @@ html body {
   color: $ms-color-accent;
 }
 
+.ms-hero__eyebrow {
+  text-transform: uppercase;
+}
+
 .ms-hero__sep::before {
   @include ms-decorative("\00B7");
 }

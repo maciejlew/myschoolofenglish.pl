@@ -105,9 +105,11 @@ Przyjemna i wesoła atmosfera, towarzysząca naszym spotkaniom, sprawia, że kur
 
 <div class="ms-offer-card" markdown="1">
 
-### Zajęcia te skierowane są do klientów korporacyjnych. {#zajęcia-dla-korporacji}
+### Zajęcia dla firm {#zajecia-dla-firm}
 
 #### „<span lang="en">Let's do business!</span>” {#business-english}
+
+Zajęcia te skierowane są do klientów korporacyjnych.
 
 Formuła zajęć oraz ich treść, częstotliwość i miejsce spotkań (siedziba szkoły czy firmy) są do ustalenia indywidualnie.
 

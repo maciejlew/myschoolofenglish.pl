@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Warsztaty literacko-przyrodnicze 'Śladami Beatrix Potter' ZAPISY JUŻ TERAZ"
+title: "Warsztaty literacko-przyrodnicze 'Śladami Beatrix Potter' – zapisy już teraz"
 date: 2016-08-24 10:43:48 +0200
 description: "Zapraszamy na warsztaty literacko-przyrodnicze poświęcone Beatrix Potter, jej twórczości, niezwykłemu życiorysowi i pasji ogrodniczej. W programie poznawanie miejsc związanych z pisarką w Krainie Jezior."
 breadcrumbs:
