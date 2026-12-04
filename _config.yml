@@ -59,6 +59,7 @@ footer_columns:
       - _pages/blog.md
       - _pages/standardy-ochrony.md
       - _pages/polityka-plikow-cookies.md
+      - _pages/dostepnosc.md
       - _pages/mapa-strony.md
   - title: "Znajdź nas"
     pages:

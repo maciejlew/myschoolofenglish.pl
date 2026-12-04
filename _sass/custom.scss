@@ -2171,6 +2171,18 @@ h2 > .ms-kicker {
   margin: 0 0 $ms-space-md;
 }
 
+.ms-statement {
+  max-width: $ms-text-width;
+  line-height: 1.7;
+  overflow-wrap: break-word;
+}
+
+.ms-statement h2 {
+  margin: $ms-space-xl 0 $ms-space-sm;
+  font-size: $ms-text-xl;
+  line-height: 1.2;
+}
+
 @media (max-width: $ms-breakpoint-mobile) {
 
   .ms-post {
