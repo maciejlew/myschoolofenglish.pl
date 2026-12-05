@@ -59,6 +59,7 @@ $ms-container-width: 1100px;
 $ms-text-width: 750px;
 $ms-shell-width: $ms-container-width; /* main column width */
 $ms-gutter: 2rem; /* main column margin */
+$ms-touch-target: 3rem;
 
 
 /* Header */
@@ -259,6 +260,16 @@ a {
 .ms-section--primary :focus-visible,
 .ms-section--price :focus-visible {
   outline-color: $ms-color-text-inverse;
+}
+
+
+.ms-hero__phone a,
+.ms-cta__phone a,
+.ms-offer-phone a {
+  display: inline-flex;
+  align-items: center;
+  min-height: $ms-touch-target;
+  padding: 0 $ms-space-xs;
 }
 
 
