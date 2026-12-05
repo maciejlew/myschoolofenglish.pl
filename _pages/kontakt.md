@@ -18,33 +18,44 @@ breadcrumbs:
 
 <section class="ms-section ms-section--subtle">
   <div class="ms-container">
+
+    <div class="ms-section-heading">
+      <p class="ms-kicker">Dane kontaktowe</p>
+      <h2>Odwiedź nas, zadzwoń lub napisz</h2>
+    </div>
+
     <div class="ms-contact">
 
-      <address class="ms-contact__details">
+      <div class="ms-contact__item ms-contact__item--address">
+        <h3>Adres</h3>
 
-        <p>Bytom, ul. Moniuszki 20</p>
+        <address>
+          ul. Moniuszki 20<br>
+          41-902 Bytom
+        </address>
 
-        <p>Email: <a href="mailto:mbachanek.myschool@gmail.com">mbachanek.myschool@gmail.com</a></p>
+        <a class="ms-button ms-button--outline"
+           href="https://maps.app.goo.gl/tFqp3VvTonAWQe2h6"
+           target="_blank"
+           rel="noopener noreferrer">
+          Otwórz w <span lang="en">Google Maps</span><span class="visually-hidden"> (otwiera się w nowej karcie)</span>
+        </a>
+      </div>
 
-        <p>Tel.: <a href="tel:+48505099321">505-099-321</a></p>
+      <div class="ms-contact__item">
+        <h3>Telefon</h3>
 
-      </address>
-
-      <div class="ms-contact__map">
-
-        <iframe
-          src="https://maps.google.pl/maps?f=q&amp;source=s_q&amp;hl=pl&amp;geocode=&amp;q=bytom+moniuszki+20&amp;aq=&amp;sll=50.347761,18.920431&amp;sspn=0.03582,0.063429&amp;ie=UTF8&amp;hq=&amp;hnear=Stanis%C5%82awa+Moniuszki+20,+Bytom,+%C5%9Bl%C4%85skie&amp;t=m&amp;ll=50.35039,18.920259&amp;spn=0.019169,0.036478&amp;z=14&amp;iwloc=A&amp;output=embed"
-          title="Mapa Google z lokalizacją szkoły, Bytom, ul. Moniuszki 20"
-          width="425"
-          height="350">
-        </iframe>
-
-        <p class="ms-contact__map-link">
-          <a href="https://maps.google.pl/maps?f=q&source=embed&hl=pl&geocode=&q=bytom+moniuszki+20&aq=&sll=50.347761,18.920431&sspn=0.03582,0.063429&ie=UTF8&hq=&hnear=Stanis%C5%82awa+Moniuszki+20,+Bytom,+%C5%9Bl%C4%85skie&t=m&ll=50.35039,18.920259&spn=0.019169,0.036478&z=14&iwloc=A">
-            Wyświetl większą mapę
-          </a>
+        <p class="ms-contact__value">
+          <a href="tel:+48505099321">505-099-321</a>
         </p>
+      </div>
 
+      <div class="ms-contact__item">
+        <h3>E-mail</h3>
+
+        <p class="ms-contact__value">
+          <a href="mailto:mbachanek.myschool@gmail.com">mbachanek.myschool@gmail.com</a>
+        </p>
       </div>
 
     </div>
@@ -58,12 +69,23 @@ breadcrumbs:
 
     <div class="ms-cta">
 
-      <h2>Chcesz zapisać dziecko?</h2>
+      <div class="ms-section-heading ms-section-heading--compact">
+        <p class="ms-kicker">Zapisy</p>
+        <h2>Chcesz zapisać dziecko?</h2>
+      </div>
 
       <p>Napisz lub zadzwoń — dobierzemy odpowiednią grupę i poziom.</p>
+
+      <a class="ms-button" href="tel:+48505099321">
+        Zadzwoń: 505-099-321
+      </a>
+
+      <p class="ms-cta__phone">
+        lub napisz:
+        <a href="mailto:mbachanek.myschool@gmail.com">mbachanek.myschool@gmail.com</a>
+      </p>
 
     </div>
 
   </div>
 </section>
-

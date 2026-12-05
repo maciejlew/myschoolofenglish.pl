@@ -66,7 +66,6 @@ Na tych technologiach opiera się zgodność strony z przyjętym standardem.
 Mimo starań mogą występować ograniczenia dostępności. Poniżej opisujemy te, które znamy. Jeśli zauważysz inny problem, skontaktuj się z nami.
 
 1. **Dokumenty PDF na stronie [Standardy ochrony](/standardy-ochrony.html)** (pełna wersja, wersja skrócona i załączniki): mogą nie być w pełni dostępne. Przygotował je zewnętrzny dostawca, a ich dostępność nie została sprawdzona.
-2. **Mapa Google na stronie [Kontakt](/kontakt.html)**: to treść zewnętrzna. Adres, telefon i e-mail podajemy także tekstem obok mapy.
 
 ## Sposób oceny
 

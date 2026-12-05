@@ -1673,67 +1673,51 @@ h2 > .ms-kicker {
    ======================================== */
 
 .ms-contact {
-  @include ms-grid(.8fr 1.2fr, $ms-space-2xl);
-  align-items: start;
+  @include ms-grid(repeat(2, minmax(0, 1fr)), $ms-space-lg);
 }
 
-
-/* ----------------------------------------
-   Dane kontaktowe
-   ---------------------------------------- */
-
-.ms-contact__details {
-  padding-top: .5rem;
-  font-style: normal;  /* <address> is italic by default */
+.ms-contact__item {
+  @include ms-card;
 }
 
-.ms-contact__details p {
+.ms-contact__item--address {
+  grid-row: span 2;
+}
+
+.ms-contact__item h3 {
+  margin: 0 0 $ms-space-sm;
+}
+
+.ms-contact__item address {
   margin: 0 0 $ms-space-md;
-  color: $ms-color-primary;
   font-size: $ms-text-lg;
+  font-style: normal;
   line-height: 1.4;
 }
 
-.ms-contact__details p:last-child {
-  margin-bottom: 0;
-}
-
-.ms-contact__details a {
-  color: $ms-color-accent;
-  font-weight: 700;
-}
-
-.ms-contact__details a:hover {
-  text-decoration: underline;
-}
-
-
-/* ----------------------------------------
-   Mapa
-   ---------------------------------------- */
-
-.ms-contact__map {
-  width: 100%;
-}
-
-.ms-contact__map iframe {
-  display: block;
-  width: 100%;
-  height: 420px;
+.ms-contact__value {
   margin: 0;
-  border: 0;
-  border-radius: $ms-radius-sm;
-  box-shadow: $ms-shadow-md;
-}
-
-.ms-contact__map-link {
-  margin: .75rem 0 0;
-  font-size: $ms-text-xs;
-}
-
-.ms-contact__map-link a {
-  color: $ms-color-accent;
+  font-size: $ms-text-lg;
   font-weight: 700;
+}
+
+.ms-contact__value a {
+  display: inline-flex;
+  align-items: center;
+  min-height: $ms-touch-target;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: $ms-breakpoint-tablet) {
+
+  .ms-contact {
+    @include ms-grid-collapse(1fr, $ms-space-md);
+  }
+
+  .ms-contact__item--address {
+    grid-row: auto;
+  }
+
 }
 
 
@@ -1754,47 +1738,8 @@ h2 > .ms-kicker {
 
 @media (max-width: $ms-breakpoint-mobile) {
 
-  .ms-contact {
-    @include ms-grid-collapse(1fr, 2.5rem);
-  }
-
-  .ms-contact__details {
-    padding-top: 0;
-  }
-
-  .ms-contact__details p {
-    margin-bottom: 1.25rem;
-    font-size: $ms-text-lg;
-  }
-
-  .ms-contact__map iframe {
-    height: 350px;
-  }
-
-}
-
-
-/* ========================================
-   Kontakt — małe telefony
-   ======================================== */
-
-@media (max-width: $ms-breakpoint-small) {
-
-  .ms-contact {
-    gap: $ms-space-lg;
-  }
-
-  .ms-contact__details p {
-    font-size: $ms-text-base;
-  }
-
-  .ms-contact__map iframe {
-    height: 300px;
-    border-radius: $ms-radius-sm;
-  }
-
-  .ms-contact__map-link {
-    font-size: $ms-text-xs;
+  .ms-contact__item {
+    padding: 1.5rem;
   }
 
 }
