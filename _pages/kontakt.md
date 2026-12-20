@@ -58,6 +58,34 @@ breadcrumbs:
         </p>
       </div>
 
+      <div class="ms-contact__item ms-contact__item--wide">
+        <div class="ms-contact__vcard">
+          <h3>Wizytówka</h3>
+
+          <p>
+            Zapisz dane szkoły w telefonie lub komputerze. Pobierzesz plik
+            w formacie <span lang="en">vCard</span> (.vcf), który otworzy się
+            w aplikacji Kontakty.
+          </p>
+
+          <a class="ms-button ms-button--outline"
+             href="/files/kontakt/my-school-of-english.vcf">
+            Dodaj do kontaktów<span class="visually-hidden"> (plik <span lang="en">vCard</span>)</span>
+          </a>
+        </div>
+
+        <figure class="ms-contact__qr">
+          <img
+            src="/assets/img/kontakt/wizytowka-qr.svg"
+            width="192"
+            height="192"
+            alt="Kod QR z linkiem do pobrania wizytówki"
+            loading="lazy"
+            decoding="async">
+          <figcaption>Zeskanuj telefonem</figcaption>
+        </figure>
+      </div>
+
     </div>
 
   </div>

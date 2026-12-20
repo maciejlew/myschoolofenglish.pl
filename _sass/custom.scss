@@ -1684,6 +1684,42 @@ h2 > .ms-kicker {
   grid-row: span 2;
 }
 
+.ms-contact__item--wide {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: $ms-space-lg;
+}
+
+.ms-contact__vcard {
+  flex: 1;
+  min-width: 0;
+}
+
+.ms-contact__qr {
+  flex: none;
+  margin: 0;
+  text-align: center;
+}
+
+.ms-contact__qr img {
+  display: block;
+  width: 12rem;
+  height: auto;
+}
+
+.ms-contact__qr figcaption {
+  margin-top: $ms-space-xs;
+  color: $ms-color-text-muted;
+  font-size: $ms-text-xs;
+}
+
+.ms-contact__item--wide p {
+  max-width: $ms-text-width;
+  margin: 0 0 $ms-space-md;
+}
+
 .ms-contact__item h3 {
   margin: 0 0 $ms-space-sm;
 }
@@ -1740,6 +1776,10 @@ h2 > .ms-kicker {
 
   .ms-contact__item {
     padding: 1.5rem;
+  }
+
+  .ms-contact__qr {
+    display: none;
   }
 
 }
