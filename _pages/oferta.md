@@ -21,6 +21,7 @@ redirect_from:
   - /tag/kurs-przygotowujacy-do-egzaminu-osmoklasisty
   - /tag/przygotowanie-do-matury
   - /tag/matura-z-angielskiego
+  - /tag/zajecia-z-angielskiego
 ---
 
 <section class="ms-section ms-section--subtle" markdown="1">

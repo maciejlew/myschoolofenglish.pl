@@ -5,16 +5,7 @@ description: "Blog My School of English w Bytomiu: relacje z warsztatów, obozó
 description_en_parts: ["My School of English"]
 permalink: /blog/
 redirect_from:
-  - /tag/kreatywne-lekcje-angielskiego/page/2
-  - /tag/angielski-na-maturze
-  - /tag/kreatywne-lekcje-angielskiego
-  - /tag/szkola-jezykowa
-  - /tag/beatrix-potter
-  - /2018/08
   - /2018/08/22/szkola-jezykowa-od-kuchni.html
-  - /tag/muzyka
-  - /type/image
-  - /tag/bytom
   - /blog/2017/09/04/zapraszamy-juz-mozna.html
   - /blog/2017/10/07/poznajmy-sie-lepiej.html
   - /blog/2017/12/27/wesolych-swiat.html
@@ -25,12 +16,32 @@ redirect_from:
   - /blog/2018/05/01/konkurs-talentow-w-my-school-of-english.html
   - /blog/2018/08/22/szkola-jezykowa-od-kuchni.html
   - /blog/2017/08/17/how-to-make-a-comedy.html
+  - /2018/09/02/sprawa-jest-powazna-juz-za-8-miesiecy-egzamin-osmoklasisty.html
+  - /2018/06/26/talent-show-w-my-school-of-english.html
   - /author/gosia
+  # kategorie
+  - /category/aktualnosci
+  - /category/aktualnosci/page/4
   - /category/koncepty
+  - /category/inspiracje
+  # formaty wpisów
+  - /type/image
+  - /type/image/page/2
+  - /type/gallery
+  - /type/video
+  - /type/audio
+  - /type/link
+  # tagi
+  - /tag/bytom
+  - /tag/muzyka
+  - /tag/kreatywne-lekcje-angielskiego/page/2
+  - /tag/angielski-na-maturze
+  - /tag/kreatywne-lekcje-angielskiego
+  - /tag/szkola-jezykowa
+  - /tag/beatrix-potter
   - /tag/inspiracja
   - /tag/literatura-dziecieca
   - /tag/literatura-anglosaska
-  # nowe: tagi
   - /tag/angielski
   - /tag/angielski-w-bytomiu
   - /tag/angielski-bytom/page/3
@@ -48,20 +59,6 @@ redirect_from:
   - /tag/wydawnictwo-usborne
   - /tag/zawod-lektora-angielskiego
   - /tag/zapisy-do-szkoly-jezykowej/feed
-  # nowe: kategorie i paginacja
-  - /category/aktualnosci
-  - /category/aktualnosci/page/4
-  - /page/5
-  # nowe: formaty wpisów
-  - /type/image/page/2
-  - /type/gallery
-  - /type/video
-  - /type/audio
-  # nowe: archiwa dat
-  - /2017/02
-  - /2018/01
-  - /2018/05
-  # tagi (część 2)
   - /tag/weekend-w-londynie
   - /tag/inspirowac
   - /tag/poczatek-roku-szkolnego
@@ -79,20 +76,22 @@ redirect_from:
   - /tag/anglia
   - /tag/czytanie-ksiazek-po-angielsku
   - /tag/praca-w-szkole-jezykowej
+  - /tag/usborne
+  - /tag/powiastki-beatrix-potter
   # feedy
   - /tag/szczesliwego-nowego-roku/feed
   - /tag/angielski-z-native-speakerami/feed
   - /author/gosia/feed
-  # kategorie, formaty, paginacja
-  - /category/inspiracje
-  - /type/link
+  # paginacja
   - /page/3
-  # archiwa dat (część 2)
+  - /page/5
+  # archiwa dat
   - /2016/05
   - /2016/07
   - /2016/09
   - /2016/12
   - /2017/01
+  - /2017/02
   - /2017/03
   - /2017/04
   - /2017/06
@@ -100,9 +99,14 @@ redirect_from:
   - /2017/09
   - /2017/10
   - /2017/12
+  - /2018/01
   - /2018/03
+  - /2018/04
+  - /2018/05
   - /2018/06
+  - /2018/08
   - /2018/09
   - /2019/12
   - /2020/09
+  - /2025/09
 ---

@@ -4,7 +4,9 @@ title: "Cennik"
 description: "Cennik lekcji angielskiego w Bytomiu: od 47 zł za 50 minut w grupie, zajęcia indywidualne i obozy językowe w Chester. Sprawdź ceny."
 keywords: cennik, ceny angielskiego, kurs angielskiego, My School of English, Bytom
 permalink: /cennik.html
-redirect_from: /cennik
+redirect_from: 
+  - /cennik
+  - /tag/chester
 type: AboutPage
 date: "2017-08-06 21:59:12"
 breadcrumbs:
